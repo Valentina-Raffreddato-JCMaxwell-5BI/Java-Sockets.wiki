@@ -16,5 +16,3 @@
 * _Questa è una pagina Wiki, all'interno di essa verranno approfonditi vari argomenti e varie scelte adoperate nel progetto._
 
 ***
-
-Wrote by [@Luca Volturno](https://github.com/Luca-Volturno-JCMaxwell-5BI)
