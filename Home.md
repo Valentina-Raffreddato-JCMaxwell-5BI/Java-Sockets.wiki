@@ -13,6 +13,6 @@
 
 ***
 
-* _Questa è una pagina Wiki, all'interno di essa verranno approfonditi vari argomenti e varie scelte adoperate nel progetto, come ad esempio la spiegazione di varie variabili utilizzate nel codice._
+* _Questa è una pagina Wiki, all'interno di essa verranno approfonditi vari argomenti e varie scelte adoperate nel progetto, come ad esempio la spiegazione delle diverse variabili utilizzate nel codice._
 
 ***
